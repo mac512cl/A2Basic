@@ -1,9 +1,9 @@
-# A2Basic 1.2: User Guide
+# A2Basic 1.3: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 26, 2026.
 Code written with Claude.
 
-This is a short guide. The complete manual, `A2Basic-1.2-Manual.pdf`, comes with
+This is a short guide. The complete manual, `A2Basic-1.3-Manual.pdf`, comes with
 the disk images. OA is the Open Apple key (Command on a IIgs).
 
 ## Installation
@@ -65,11 +65,13 @@ Program > Compile (OA-B) turns the program into 6502 machine language. Choose wh
 
 | Choice | File | How to start it |
 |---|---|---|
-| Applesoft program | BAS | `-NAME` or `RUN NAME` in Applesoft |
-| ProDOS application | SYS, `NAME.SYSTEM` | From DeskTop or any program selector, without BASIC.SYSTEM |
-| Machine code subroutine | BIN | `BLOAD` it and `CALL` its address. See the samples PRIMES and PRIMES.MAIN |
+| System file | SYS, `NAME.SYSTEM` | From DeskTop or any program selector, without BASIC.SYSTEM |
+| Binary executable | BIN | `BRUN NAME`, or `BLOAD` it and `CALL` its address. See the samples PRIMES and PRIMES.MAIN |
 
-Loops, comparisons, arrays and whole numbers gain the most. NEW, LIST, DEL,
+The name of a binary executable is yours to choose: nothing is added to it.
+
+Whole numbers from -32768 to 32767 gain the most, about 5 to 34 times. Numbers
+with decimals gain 2 to 3 times, and SIN, COS and LOG little. NEW, LIST, DEL,
 LOAD, SAVE and CONT cannot be compiled.
 
 ## How long can a program be?
@@ -78,8 +80,7 @@ LOAD, SAVE and CONT cannot be compiled.
 |---|---|
 | Edit it | About 20K of text with 128K; with extra memory, hundreds of K |
 | Run it in Applesoft | About 35,000 bytes, as a BAS file |
-| Compile it to BAS | A result of about 34K, with its simple variables |
-| Compile it to SYS | A result of about 41K, with its simple variables |
+| Compile it to a system file | A result of about 41K, with its simple variables |
 
 When the compiled program does not fit, A2Basic compiles again by itself and
 leaves some statements in Applesoft. It works the same, but is slower.

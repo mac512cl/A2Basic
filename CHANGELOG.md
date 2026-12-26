@@ -1,5 +1,14 @@
 # Changelog
 
+## v1.3 – 2026-12-26
+
+- New: compiled programs are much faster. SIEVE takes 3.8 seconds; it was 7.9 with version 1.2, and 67 in Applesoft. Whole numbers have their own 16-bit arithmetic, also in normal variables (without %), and there are own routines for FOR and NEXT, SQR, powers from 1 to 16, HPLOT, and PRINT on the 40-column screen.
+- New: SQR and small powers are more exact than in Applesoft: 7^2 is 49, not 49.0000001.
+- Changed: Compile makes a system file (SYS) or a binary executable (BIN). The choice for a BAS file with machine language inside is gone.
+- Changed: nothing is added to the name of a binary executable; it was `.BIN`. A2Basic does not let it replace the program itself.
+- Changed: a compiled program only carries the routines that it uses.
+- Changed: there is less room for variables and numbers in the compiler (2,300 bytes; it was 3,500). The new code needed the memory.
+
 ## v1.2 – 2026-12-26
 
 - New: long programs. The compiler has no limit of lines any more, and room for many more variables and numbers.
