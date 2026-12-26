@@ -56,7 +56,7 @@ A2Basic is free for personal use. Commercial use is not allowed. See [LICENSE.tx
 
 The disk images also contain software by others, which these terms do not cover:
 
-- The graphical toolkit and, on the disks called A2Desktop, the DeskTop programs, from the [Apple II DeskTop](https://github.com/a2stuff/a2d) project.
+- The graphical toolkit and, on the disks with DeskTop in their name, the DeskTop programs, from the [Apple II DeskTop](https://github.com/a2stuff/a2d) project.
 - ProDOS 8, which is based on Apple's ProDOS, and Apple's BASIC.SYSTEM 1.7.
 
 Apple and Applesoft are trademarks of their owners. A2Basic is not related to them.
