@@ -19,6 +19,7 @@ Every version is on the [Releases](../../releases) page, with what changed in it
 - **Run** in the real Applesoft of the computer. After an error, the editor goes to the line.
 - **Check** finds mistakes without running the program.
 - **Compile** to 6502 machine language, on the Apple II. The sample SIEVE goes from 63 to 8 seconds. The result is an Applesoft program (BAS), a ProDOS application (`NAME.SYSTEM`), or a machine code subroutine (BIN) for CALL.
+- **Long programs**: the editor uses all the memory that there is, and the compiler makes the result smaller when it would not fit.
 
 | Start screen | Compile | After an error |
 | --- | --- | --- |

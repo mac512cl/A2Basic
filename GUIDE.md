@@ -1,9 +1,9 @@
-# A2Basic 1.1: User Guide
+# A2Basic 1.2: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 26, 2026.
 Code written with Claude.
 
-This is a short guide. The complete manual, `A2Basic-1.1-Manual.pdf`, comes with
+This is a short guide. The complete manual, `A2Basic-1.2-Manual.pdf`, comes with
 the disk images. OA is the Open Apple key (Command on a IIgs).
 
 ## Installation
@@ -74,4 +74,12 @@ LOAD, SAVE and CONT cannot be compiled.
 
 ## How long can a program be?
 
-A program can have about 21K of text with 128K, and up to 64K of text with extra memory. The compiler accepts up to 1,200 lines, and a result of about 34K.
+| To | The program can have |
+|---|---|
+| Edit it | About 20K of text with 128K; with extra memory, hundreds of K |
+| Run it in Applesoft | About 35,000 bytes, as a BAS file |
+| Compile it to BAS | A result of about 34K, with its simple variables |
+| Compile it to SYS | A result of about 41K, with its simple variables |
+
+When the compiled program does not fit, A2Basic compiles again by itself and
+leaves some statements in Applesoft. It works the same, but is slower.

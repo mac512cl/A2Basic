@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.2 – 2026-12-26
+
+- New: long programs. The compiler has no limit of lines any more, and room for many more variables and numbers.
+- New: when the result does not fit in the main memory, A2Basic compiles again and leaves the longest statements in Applesoft, until it fits. If it cannot, it says how many bytes there are too many.
+- New: the start screen has a check mark at the program that was used last, when more than one is open.
+- Changed: the editor keeps memory free to compile. Remarks take no room in the compiled program.
+- Changed: Desktop is only in the Windows menu (OA-D). It was in the File menu too.
+- Changed: Setup > Printers has the buttons OK and Edit. OK closes the list; Edit, E or a double click changes the printer, and OK there saves it.
+- Fixed: Run says when a program is too long for Applesoft. Before, nothing happened.
+- Fixed: interface cards for printers are called as their protocol asks, as in A2Works 2.15.
+
 ## v1.1 – 2026-12-26
 
 - New: Compile asks what to make: an Applesoft program (BAS), a ProDOS application (SYS, `NAME.SYSTEM`), or a machine code subroutine (BIN) at an address that you choose.
