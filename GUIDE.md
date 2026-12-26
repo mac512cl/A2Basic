@@ -1,9 +1,9 @@
-# A2Basic 1.3: User Guide
+# A2Basic 1.4: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 26, 2026.
 Code written with Claude.
 
-This is a short guide. The complete manual, `A2Basic-1.3-Manual.pdf`, comes with
+This is a short guide. The complete manual, `A2Basic-1.4-Manual.pdf`, comes with
 the disk images. OA is the Open Apple key (Command on a IIgs).
 
 ## Installation

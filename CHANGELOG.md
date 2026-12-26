@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.4 – 2026-12-26
+
+- Fixed: after running a system file from A2Basic and going back to the editor, the next Run stopped the computer.
+- Fixed: after Compile, the RAM disk of ProDOS (/RAM) could be missing for the program that was started, and after Quit.
+- Nothing changed in the compiler or in compiled programs.
+
 ## v1.3 – 2026-12-26
 
 - New: compiled programs are much faster. SIEVE takes 3.8 seconds; it was 7.9 with version 1.2, and 67 in Applesoft. Whole numbers have their own 16-bit arithmetic, also in normal variables (without %), and there are own routines for FOR and NEXT, SQR, powers from 1 to 16, HPLOT, and PRINT on the 40-column screen.
