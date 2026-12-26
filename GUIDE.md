@@ -1,9 +1,9 @@
-# A2Basic 1.0: User Guide
+# A2Basic 1.1: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 26, 2026.
 Code written with Claude.
 
-This is a short guide. The complete manual, `A2Basic-1.0-Manual.pdf`, comes with
+This is a short guide. The complete manual, `A2Basic-1.1-Manual.pdf`, comes with
 the disk images. OA is the Open Apple key (Command on a IIgs).
 
 ## Installation
@@ -61,12 +61,17 @@ have to switch the computer off, A2Basic opens your programs again the next time
 
 ## Compiling
 
-Program > Compile (OA-B) turns the program into 6502 machine language. The
-result runs in Applesoft with `-NAME`, without A2Basic.
+Program > Compile (OA-B) turns the program into 6502 machine language. Choose what to make:
+
+| Choice | File | How to start it |
+|---|---|---|
+| Applesoft program | BAS | `-NAME` or `RUN NAME` in Applesoft |
+| ProDOS application | SYS, `NAME.SYSTEM` | From DeskTop or any program selector, without BASIC.SYSTEM |
+| Machine code subroutine | BIN | `BLOAD` it and `CALL` its address. See the samples PRIMES and PRIMES.MAIN |
 
 Loops, comparisons, arrays and whole numbers gain the most. NEW, LIST, DEL,
 LOAD, SAVE and CONT cannot be compiled.
 
 ## How long can a program be?
 
-A program can have about 21K of text with 128K, and up to 64K of text with extra memory. The compiler accepts up to 1,500 lines, and a result of about 34K.
+A program can have about 21K of text with 128K, and up to 64K of text with extra memory. The compiler accepts up to 1,200 lines, and a result of about 34K.

@@ -18,7 +18,7 @@ Every version is on the [Releases](../../releases) page, with what changed in it
 - **Editor** for normal Applesoft files (BAS) and text files: automatic line numbers, renumbering, find and replace, undo, clipboard, printing, and up to 10 programs at once with extra memory.
 - **Run** in the real Applesoft of the computer. After an error, the editor goes to the line.
 - **Check** finds mistakes without running the program.
-- **Compile** to 6502 machine language, on the Apple II. The sample SIEVE goes from 63 to 8 seconds. The result is a file that runs in BASIC.SYSTEM without A2Basic.
+- **Compile** to 6502 machine language, on the Apple II. The sample SIEVE goes from 63 to 8 seconds. The result is an Applesoft program (BAS), a ProDOS application (`NAME.SYSTEM`), or a machine code subroutine (BIN) for CALL.
 
 | Start screen | Compile | After an error |
 | --- | --- | --- |
