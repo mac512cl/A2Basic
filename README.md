@@ -19,7 +19,10 @@ Every version is on the [Releases](../../releases) page, with what changed in it
 - **Run** in the real Applesoft of the computer. After an error, the editor goes to the line.
 - **Check** finds mistakes without running the program.
 - **Compile** to 6502 machine language, on the Apple II. The sample SIEVE goes from 67 to 4 seconds. The result is a system file (`NAME.SYSTEM`) that starts from ProDOS, or a binary executable for BRUN and CALL.
+- **A2B programs**: Applesoft with DHGR, RECT, CIRCLE, BOX and FILL, to draw in high and double high resolution. They have their own file type, and run and compile like the others. See the sample SHAPES.
 - **Long programs**: the editor uses all the memory that there is, and the compiler makes the result smaller when it would not fit.
+
+![Pictures of the sample SHAPES in double high resolution](docs/shapes.png)
 
 | Start screen | Compile | After an error |
 | --- | --- | --- |
@@ -39,7 +42,7 @@ A2Basic finds and uses RamWorks-compatible memory cards in the IIe and IIc, and 
 | `A2Basic-DeskTop-800K.po` | Apple II DeskTop, A2Basic and sample programs |
 | `A2Basic-800K.po` | Starts A2Basic directly, with sample programs |
 | `A2Basic-140K-1-Editor.po` | Start screen and editor |
-| `A2Basic-140K-2-Compiler.po` | Compiler and sample programs |
+| `A2Basic-140K-2-Compiler.po` | Compiler and sample programs. With the 140K disks, A2B programs have to be compiled to run them |
 
 ## Status
 

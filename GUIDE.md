@@ -1,9 +1,9 @@
-# A2Basic 1.4: User Guide
+# A2Basic 1.5: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 26, 2026.
 Code written with Claude.
 
-This is a short guide. The complete manual, `A2Basic-1.4-Manual.pdf`, comes with
+This is a short guide. The complete manual, `A2Basic-1.5-Manual.pdf`, comes with
 the disk images. OA is the Open Apple key (Command on a IIgs).
 
 ## Installation
@@ -59,6 +59,25 @@ Applesoft (`&` comes back). After an error, the cursor is on the line where it
 happened. Control-C stops a program. If it hangs, press Control-Reset. If you
 have to switch the computer off, A2Basic opens your programs again the next time.
 
+## Drawing with A2B programs
+
+An A2B program is an Applesoft program with more words for graphics. Open an A2B
+file, or start a new program and choose Program > A2B Graphics.
+
+| Word | What it does |
+|---|---|
+| `DHGR` | Double high resolution, 140 by 192 in 16 colors |
+| `DHGR 560` | Double high resolution, 560 by 192 in black and white |
+| `RECT x1,y1 TO x2,y2` | A rectangle between two opposite corners |
+| `CIRCLE x,y,r` or `CIRCLE x,y,rx,ry` | A circle, or an ellipse |
+| `BOX x1,y1 TO x2,y2,d` | A box in three dimensions, d rows deep |
+| `FILL` before RECT, CIRCLE or BOX | The same shape, filled with the color |
+
+The shapes work in HGR and HGR2 too. The color is the one of HCOLOR=: 0 to 15 in
+DHGR. A2B programs run from A2Basic or compiled; RUN in BASIC.SYSTEM does not know
+the new words. With the 140K disks, compile them to run them. DHGR destroys files
+on the /RAM disk, because the picture is in the same memory.
+
 ## Compiling
 
 Program > Compile (OA-B) turns the program into 6502 machine language. Choose what to make:
@@ -79,7 +98,7 @@ LOAD, SAVE and CONT cannot be compiled.
 | To | The program can have |
 |---|---|
 | Edit it | About 20K of text with 128K; with extra memory, hundreds of K |
-| Run it in Applesoft | About 35,000 bytes, as a BAS file |
+| Run it in Applesoft | About 35,000 bytes as a BAS file, or 32,000 as an A2B file |
 | Compile it to a system file | A result of about 41K, with its simple variables |
 
 When the compiled program does not fit, A2Basic compiles again by itself and

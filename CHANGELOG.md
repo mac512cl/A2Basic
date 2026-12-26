@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.5 – 2026-12-26
+
+- New: A2B programs (ProDOS type $F2), Applesoft with words to draw in high and double high resolution. Normal programs (BAS) do not change.
+  - DHGR (140 by 192 in 16 colors) and DHGR 560 (560 by 192 in black and white).
+  - RECT, CIRCLE (also ellipses) and BOX (a box in three dimensions), and FILL before each of them. They work in HGR, HGR2 and DHGR.
+  - HCOLOR= and HPLOT work in double high resolution too.
+  - They run in the real Applesoft, and compile to a system file or a binary executable.
+- New: Program > A2B Graphics turns the new words on and off for a program.
+- New sample: SHAPES.
+- Fixed: CATALOG with a path did not work in a compiled system file.
+
 ## v1.4 – 2026-12-26
 
 - Fixed: after running a system file from A2Basic and going back to the editor, the next Run stopped the computer.
