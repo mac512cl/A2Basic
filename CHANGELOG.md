@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.7 – 2026-12-27
+
+- New: the editor shows the commands and functions of Applesoft in bold, also while you type. What is in quotes, or after REM or DATA, stays normal. In A2B programs the words for graphics are bold too.
+- New: bold shows what Applesoft will read, so it also finds a word hidden in the name of a variable: SCORE has OR.
+- New: the last line of the window says what kind of program it is: BAS or A2B.
+- Fixed: Compile says when the disk is full. Before, it only said that the disk could not be read or written.
+
 ## v1.6 – 2026-12-27
 
 - New: Compile proposes the name of the program with `.BIN` at the end for a binary executable. ProDOS cannot have two files with the same name in a folder, even when their types are different.

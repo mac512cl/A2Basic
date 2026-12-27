@@ -1,9 +1,9 @@
-# A2Basic 1.6: User Guide
+# A2Basic 1.7: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 27, 2026.
 Code written with Claude.
 
-This is a short guide. The complete manual, `A2Basic-1.6-Manual.pdf`, comes with
+This is a short guide. The complete manual, `A2Basic-1.7-Manual.pdf`, comes with
 the disk images. OA is the Open Apple key (Command on a IIgs).
 
 ## Installation
@@ -47,6 +47,8 @@ Menus open with Escape and the arrows, or with the mouse. OA-? shows the keys of
 
 ## Writing
 
+- Commands and functions are in bold. Bold shows what Applesoft will read, also inside a name: SCORE has OR, so it cannot be the name of a variable.
+- The line below the program shows the place of the cursor, the kind of program (BAS or A2B) and the free memory.
 - With Auto Number, Return starts the next line with its number.
 - Program > Renumber gives new numbers to all lines, and changes them in GOTO, GOSUB and THEN too.
 - A line without a number gets one when you save, run or compile. An empty line is not kept.
