@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.8 – 2026-12-27
+
+- New: Compile can make a relocatable binary executable: BLOAD can put it at any address that ends in 00, and it still works. The one with a fixed address is as before.
+- New: Save As, and the other dialogs where you give a file name, show the folders and files in a list, as Open does, with the name below. You do not need another window to choose the folder.
+- New: the lists in Open, Save As and the other dialogs have a complete scroll bar: arrows, a track and a thumb that you can drag.
+- New: when a binary executable is ready, A2Basic shows where it goes in memory, for example $6000-$7A3F.
+- Changed: DHGR5 is the new word for double high resolution in black and white. It was DHGR 560. DHGR does not take a number any more.
+- Changed: A2B programs from versions 1.5 to 1.7 that have DHGR 560 or DHGR 140 change to DHGR5 or DHGR when they are opened. Save them to keep the change. Versions before this one do not know DHGR5.
+- Changed: Compile shows From: and To: only for a binary executable.
+- Fixed: in 1.7 the message that a program is ready showed its folder too.
+
 ## v1.7 – 2026-12-27
 
 - New: the editor shows the commands and functions of Applesoft in bold, also while you type. What is in quotes, or after REM or DATA, stays normal. In A2B programs the words for graphics are bold too.

@@ -1,9 +1,9 @@
-# A2Basic 1.7: User Guide
+# A2Basic 1.8: User Guide
 
 Designed by José Ricci. Rotterdam, The Netherlands, December 27, 2026.
 Code written with Claude.
 
-This is a short guide. The complete manual, `A2Basic-1.7-Manual.pdf`, comes with
+This is a short guide. The complete manual, `A2Basic-1.8-Manual.pdf`, comes with
 the disk images. OA is the Open Apple key (Command on a IIgs).
 
 ## Installation
@@ -69,7 +69,7 @@ file, or start a new program and choose Program > A2B Graphics.
 | Word | What it does |
 |---|---|
 | `DHGR` | Double high resolution, 140 by 192 in 16 colors |
-| `DHGR 560` | Double high resolution, 560 by 192 in black and white |
+| `DHGR5` | Double high resolution, 560 by 192 in black and white |
 | `RECT x1,y1 TO x2,y2` | A rectangle between two opposite corners |
 | `CIRCLE x,y,r` or `CIRCLE x,y,rx,ry` | A circle, or an ellipse |
 | `BOX x1,y1 TO x2,y2,d` | A box in three dimensions, d rows deep |
@@ -80,6 +80,9 @@ DHGR. A2B programs run from A2Basic or compiled; RUN in BASIC.SYSTEM does not kn
 the new words. With the 140K disks, compile them to run them. DHGR destroys files
 on the /RAM disk, because the picture is in the same memory.
 
+Programs from versions 1.5 to 1.7 with DHGR 560 or DHGR 140 change to DHGR5 or
+DHGR when you open them. Save them to keep the change.
+
 ## Compiling
 
 Program > Compile (OA-B) turns the program into 6502 machine language. Choose what to make:
@@ -87,10 +90,15 @@ Program > Compile (OA-B) turns the program into 6502 machine language. Choose wh
 | Choice | File | How to start it |
 |---|---|---|
 | System file | SYS, `NAME.SYSTEM` | From DeskTop or any program selector, without BASIC.SYSTEM |
-| Binary executable | BIN, `NAME.BIN` | `BRUN NAME.BIN`, or `BLOAD` it and `CALL` its address. See the samples PRIMES and PRIMES.MAIN |
+| Binary executable, fixed address | BIN, `NAME.BIN` | `BRUN NAME.BIN`, or `BLOAD` it and `CALL` its address. See the samples PRIMES and PRIMES.MAIN |
+| Binary executable, relocatable | BIN, `NAME.BIN` | The same, and it can go to another address that ends in 00, for example `BLOAD NAME.BIN,A$7000` and `CALL 28672` |
 
 A2Basic proposes these names, and you can change them. A name in ProDOS has at most
 15 letters, with `.SYSTEM` or `.BIN` included.
+
+For a binary executable, From is the address where it goes and To is where its
+memory ends. $6000 to $9600 is right for most programs. A relocatable one is 5 to
+11 percent longer. To move it after it has run, `BLOAD` it again.
 
 Whole numbers from -32768 to 32767 gain the most, about 5 to 34 times. Numbers
 with decimals gain 2 to 3 times, and SIN, COS and LOG little. NEW, LIST, DEL,
