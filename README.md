@@ -18,7 +18,7 @@ Every version is on the [Releases](../../releases) page, with what changed in it
 - **Editor** for normal Applesoft files (BAS) and text files: automatic line numbers, renumbering, find and replace, undo, clipboard, printing, and up to 10 programs at once with extra memory.
 - **Run** in the real Applesoft of the computer. After an error, the editor goes to the line.
 - **Check** finds mistakes without running the program.
-- **Compile** to 6502 machine language, on the Apple II. The sample SIEVE goes from 67 to 4 seconds. The result is a system file (`NAME.SYSTEM`) that starts from ProDOS, or a binary executable for BRUN and CALL.
+- **Compile** to 6502 machine language, on the Apple II. The sample SIEVE goes from 67 to 4 seconds. The result is a system file (`NAME.SYSTEM`) that starts from ProDOS, or a binary executable (`NAME.BIN`) for BRUN and CALL.
 - **A2B programs**: Applesoft with DHGR, RECT, CIRCLE, BOX and FILL, to draw in high and double high resolution. They have their own file type, and run and compile like the others. See the sample SHAPES.
 - **Long programs**: the editor uses all the memory that there is, and the compiler makes the result smaller when it would not fit.
 

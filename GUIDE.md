@@ -1,9 +1,9 @@
-# A2Basic 1.5: User Guide
+# A2Basic 1.6: User Guide
 
-Designed by José Ricci. Rotterdam, The Netherlands, December 26, 2026.
+Designed by José Ricci. Rotterdam, The Netherlands, December 27, 2026.
 Code written with Claude.
 
-This is a short guide. The complete manual, `A2Basic-1.5-Manual.pdf`, comes with
+This is a short guide. The complete manual, `A2Basic-1.6-Manual.pdf`, comes with
 the disk images. OA is the Open Apple key (Command on a IIgs).
 
 ## Installation
@@ -85,9 +85,10 @@ Program > Compile (OA-B) turns the program into 6502 machine language. Choose wh
 | Choice | File | How to start it |
 |---|---|---|
 | System file | SYS, `NAME.SYSTEM` | From DeskTop or any program selector, without BASIC.SYSTEM |
-| Binary executable | BIN | `BRUN NAME`, or `BLOAD` it and `CALL` its address. See the samples PRIMES and PRIMES.MAIN |
+| Binary executable | BIN, `NAME.BIN` | `BRUN NAME.BIN`, or `BLOAD` it and `CALL` its address. See the samples PRIMES and PRIMES.MAIN |
 
-The name of a binary executable is yours to choose: nothing is added to it.
+A2Basic proposes these names, and you can change them. A name in ProDOS has at most
+15 letters, with `.SYSTEM` or `.BIN` included.
 
 Whole numbers from -32768 to 32767 gain the most, about 5 to 34 times. Numbers
 with decimals gain 2 to 3 times, and SIN, COS and LOG little. NEW, LIST, DEL,

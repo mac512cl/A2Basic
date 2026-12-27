@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.6 – 2026-12-27
+
+- New: Compile proposes the name of the program with `.BIN` at the end for a binary executable. ProDOS cannot have two files with the same name in a folder, even when their types are different.
+- Changed: names have at most 15 letters in ProDOS. If the name would be longer with `.BIN` or `.SYSTEM`, A2Basic says so and proposes a shorter one, which can be changed. Before, `.SYSTEM` shortened it without a message.
+- Changed: the sample PRIMES.MAIN uses PRIMES.BIN; it was COUNTER.
+
 ## v1.5 – 2026-12-26
 
 - New: A2B programs (ProDOS type $F2), Applesoft with words to draw in high and double high resolution. Normal programs (BAS) do not change.
